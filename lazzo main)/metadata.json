@@ -1,0 +1,6 @@
+{
+  "name": "Lazzo",
+  "description": "Smart Office Catering Platform for modern corporate organizations with AI-powered recommendations",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

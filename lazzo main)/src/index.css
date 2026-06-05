@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-primary: #0F5132;
+  --color-primary-hover: #0a3a24;
+  --color-secondary: #198754;
+  --color-secondary-hover: #146c43;
+  --color-bg-light: #F8F9FA;
+  
+  --radius-card: 16px;
+  --radius-button: 12px;
+}
+
+/* Custom styles for Leaflet elements and interactive scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom CSS to prevent page scroll jumping on focus and ensure card content overflows beautifully */
+body {
+  background-color: var(--color-bg-light);
+  overflow-x: hidden;
+}
+
+/* Custom modern glass effect */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(15, 81, 50, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 81, 50, 0.1);
+}
+
+.card-shadow {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.rounded-lazzo {
+  border-radius: 16px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
